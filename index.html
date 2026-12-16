@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>first project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="container">
+          <div class="logo"><h2>عيادة أورا</h2></div>
+          <div class="linksAndBtn">
+            <ul>
+              <li><a href="#home">الرئيسية</a></li>
+              <li><a href="#services">خدماتنا</a></li>
+              <li><a href="#bookingForm">احجز موعدك</a></li>
+            </ul>
+            <button>
+              <a href="login.html" class="login-nav-btn">تسجيل الدخول</a>
+            </button>
+          </div>
+          <button class="displayBtn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Start Hero Section -->
+    <div class="heroSection" id="home">
+      <div class="container">
+        <div class="heroText">
+          <p class="badge">رعاية طبية بمعايير عالمية</p>
+          <h1>ابتسامتك تستحق رعاية طبية متكاملة</h1>
+          <p>
+            نقدم في عيادة أورا أحدث تقنيات طب وتجميل الأسنان بدون ألم، على يد
+            نخبة من الأطباء المتخصصين لضمان راحتك وثقتك.
+          </p>
+          <a href="#bookingForm" class="bookingBtn">احجز استشارتك الآن</a>
+        </div>
+        <div class="heroImg">
+          <img
+            class="heroImage"
+            src="assets/images/doctor.jpg"
+            alt="صورة ابتسامة جميلة"
+          />
+        </div>
+      </div>
+    </div>
+
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="title">خدماتنا</h2>
+        <div class="cards">
+          <div class="card">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+            <h3>تبييض الأسنان بالليزر</h3>
+            <p>
+              احصل على ابتسامة ناصعة البياض في جلسة واحدة بأحدث أجهزة الليزر
+              الآمنة تماماً على مينا الأسنان.
+            </p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-teeth"></i>
+            <h3>تقويم الأسنان الشفاف</h3>
+            <p>
+              نصحح اصطفاف الأسنان باستخدام أحدث تقنيات التقويم الشفاف غير المرئي
+              لراحة تامة ومظهر طبيعي.
+            </p>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-tooth"></i>
+            <h3>زراعة الأسنان الفورية</h3>
+            <p>
+              تعويض الأسنان المفقودة بغرسات تيتانيوم ألمانية عالية الجودة تدوم
+              مدى الحياة بدون ألم.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Start Booking Form (Back-end Handover) -->
+    <section class="booking" id="bookingForm">
+      <div class="container">
+        <h2>احجز موعدك الآن</h2>
+        <form action="#" method="POST">
+          <label for="nameLabel">اكتبلنا اسمك الجميل </label>
+          <input
+            id="nameLabel"
+            required
+            name="full_name"
+            type="text"
+            placeholder="اسمك الجميل "
+          />
+          <label for="phoneLabel">دخلنا رقمك</label>
+          <input
+            id="phoneLabel"
+            required
+            name="phone_number"
+            type="tel"
+            placeholder="رقمك"
+          />
+          <label for="serviceLable">اختار نوع الخدمة</label>
+          <select name="service_type" id="serviceLable">
+            <option value="implant">زراعة الأسنان</option>
+            <option value="braces">تقويم الأسنان</option>
+            <option value="whitening">تبييض الأسنان</option>
+          </select>
+          <label for="noteLabel">اكتبلنا ملاحظاتك </label>
+          <textarea
+            maxlength="250"
+            id="noteLabel"
+            name="note"
+            cols="30"
+            rows="10"
+            placeholder=" هل لديك أي استفسار أو موعد مفضل؟ "
+          ></textarea>
+          <button type="submit" value="submit">احجز الآن</button>
+        </form>
+      </div>
+    </section>
+
+    <footer><p>جميع الحقوق محفوظة © 2026 عيادة أورا لطب الأسنان</p></footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
